@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --deep-green: #2e7d32;
+  --fresh-green: #66bb6a;
+  --gold: #d4af37;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-charcoal dark:bg-[#14201a] dark:text-[#EDF3EC] font-sans antialiased;
+}
+
+h1, h2, h3, .display {
+  @apply font-display;
+}
+
+.eyebrow {
+  @apply font-sans font-semibold uppercase text-[0.72rem] tracking-[0.14em] text-deep-green;
+}
+
+.btn-primary {
+  @apply inline-flex items-center gap-2 rounded-full bg-deep-green px-7 py-3.5 text-sm font-semibold text-white shadow-[0_6px_20px_rgba(46,125,50,0.25)] transition hover:-translate-y-0.5 hover:bg-[#256428];
+}
+
+.btn-ghost {
+  @apply inline-block rounded-full border-[1.5px] border-charcoal px-7 py-3 text-sm font-semibold text-charcoal transition hover:bg-charcoal hover:text-white dark:border-[#EDF3EC] dark:text-[#EDF3EC] dark:hover:bg-[#EDF3EC] dark:hover:text-charcoal;
+}
+
+.btn-ghost.active-cat {
+  @apply bg-deep-green text-white border-deep-green;
+}
+
+.card {
+  @apply rounded-[18px] bg-white shadow-[0_10px_30px_rgba(28,43,30,0.06)] transition hover:-translate-y-1.5 hover:shadow-[0_18px_40px_rgba(28,43,30,0.12)] dark:bg-[#1D2C22] dark:shadow-[0_10px_30px_rgba(0,0,0,0.35)];
+}
+
+.nav-link {
+  @apply text-sm font-medium text-charcoal/80 transition hover:text-deep-green hover:opacity-100 dark:text-[#EDF3EC]/90;
+}
+
+.nav-link.active {
+  @apply text-deep-green opacity-100;
+}
+
+.gold-underline {
+  @apply relative inline-block;
+}
+.gold-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.06em;
+  height: 0.32em;
+  background: var(--gold);
+  opacity: 0.45;
+  z-index: -1;
+  border-radius: 2px;
+}
+
+.tag {
+  @apply inline-block rounded-full bg-[#E8F5E9] px-3 py-1 text-[0.7rem] font-semibold tracking-wide text-deep-green dark:bg-[#25392c];
+}
+
+.breadcrumb {
+  @apply text-xs text-charcoal/60 dark:text-[#EDF3EC]/60;
+}
+.breadcrumb a {
+  @apply text-deep-green;
+}
